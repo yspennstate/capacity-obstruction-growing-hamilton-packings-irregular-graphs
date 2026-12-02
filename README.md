@@ -1,6 +1,6 @@
 # A capacity obstruction to growing Hamilton packings in dense irregular graphs
 
-**Author:** Yitzchak Shmalo (Einstein Institute of Mathematics, The Hebrew University of Jerusalem)
+**Author:** Yitzchak Shmalo (Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem)
 
 ## Summary
 We prove that the universal growing-degree hitting-time equivalence between minimum degree $k$ and packing $\lfloor k/2 \rfloor$ edge-disjoint Hamilton cycles (plus a disjoint perfect matching when $k$ is odd) fails on irregular super-Dirac host graphs. For every $m \ge 1$, the explicit $16m$-vertex host $H^{(m)}$ of minimum degree $5n/8$ admits the full packing for all $1 \le k \le n/8$, yet satisfies
