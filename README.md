@@ -10,7 +10,7 @@ $$\mathbb{P}(\tau_k = \sigma_k) \le n e^{-k/684} + e^{-kn/3120}$$
 in the uniform random-order edge process. Failure occurs with high probability whenever $k / \log n \to \infty$ (and already for $k \ge C \log n$ with $C > (1/9 - \log(10/9))^{-1}$), and the same capacity obstruction extends to every fixed super-Dirac margin $0 < \varepsilon < 1/2$.
 
 ## Repository Contents
-- `main.tex` / `main.pdf` — Complete manuscript with full proofs, vector figures, symbol table, and provenance-backed AI disclosure.
+- `main.tex` / [`main.pdf`](main.pdf) — Complete manuscript with full proofs, vector figures, symbol table, and provenance-backed AI disclosure.
 - `figures/` — Vector PDF figures (`fig1_irregular_dirac_host.pdf`, `fig2_capacity_deficit_vs_k.pdf`, `fig3_epsilon_margin_and_audit.pdf`).
 - `explore.py` — Exhaustive small-graph cut-capacity checks, host validation, and exact rational constant checks.
 - `audit.py` — Independent host construction, constructive cycle/matching witnesses, and $K_{2,3,3}$ enumeration.
